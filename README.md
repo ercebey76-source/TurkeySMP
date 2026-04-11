@@ -1,2 +1,3 @@
 # TurkeySMP
-Turkey SMP için yapılmıltır
+Turkey SMP için yapılmıştır
+
